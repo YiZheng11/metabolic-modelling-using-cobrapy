@@ -26,7 +26,7 @@ Open the notebook with Jupyter and run the cells in order.
 
 ## Results: effect of oxygen
 
-- With oxygen and a glucose uptake of 10 mmol·gDW⁻¹·h⁻¹, the predicted growth rate is about 0.874 h⁻¹.
+- With oxygen and a glucose uptake of 10 mmol·gDW-1·h-1, the predicted growth rate is about 0.874 h-1.
 - Without oxygen, growth drops by about 76% but does not stop, consistent with *E. coli* being a facultative anaerobe.
 - Without respiration, ATP comes mainly from substrate-level phosphorylation, and fermentation products such as acetate and ethanol are secreted.
 
